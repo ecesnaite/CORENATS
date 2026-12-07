@@ -19,7 +19,7 @@ names <- colnames(Accu_press)
 long_accu <- Accu_press %>% 
   pivot_longer(cols = names[1:3], 
                names_to = "presentation",
-               names_prefix = "accuracy_plot_niko",
+               names_prefix = "accuracy_plot",
                values_to = "accuracy")
 
 # linear model specification

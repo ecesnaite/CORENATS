@@ -50,7 +50,7 @@ for (i in 1:2) {
   long_RT_lag_model$lag <- rep(c(1:5), 31)
   
   # linear model linking reaction times to the lag
-  model_list[[i]] <- lmer(RT ~ lag + (1 + lag | participant) , data = long_RT_lag_model)
+  model_list[[i]] <- lmer(RT ~ lag + (1 | participant) , data = long_RT_lag_model)
 }
 summary(model_list[[2]])
 
